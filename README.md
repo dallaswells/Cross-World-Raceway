@@ -1,10 +1,10 @@
 # Cross World Raceway
 
-A Unity 2D platformer by Dallas Wells. Run through four seasons, collect seven Chaos Emeralds, and unlock the Aurora Vault flight course.
+A Unity 2D platformer by Dallas Wells. Run through four seasons, collect the seven Chaos Emeralds, and unlock the Chemical Zone flight course.
 
 [Play in your browser](https://dallaswells.github.io/Cross-World-Raceway/) · [GitHub repository](https://github.com/dallaswells/Cross-World-Raceway)
 
-The WebGL build runs in a desktop browser with WebGL and keyboard support. Select **Play** on the game screen to start racing.
+Select **Play** on the game screen to start racing.
 
 ## Run in Unity
 
